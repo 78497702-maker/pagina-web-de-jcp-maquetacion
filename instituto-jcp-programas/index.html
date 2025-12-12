@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="I.E.S.T.P. Jaime Cerrón Palomino - Chongos Bajo, Chupaca - Programas de Diseño y Programación Web y Producción Agropecuaria">
+    <title>Programas de Estudio - I.E.S.T.P. Jaime Cerrón Palomino</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+       
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+            <div class="navbar-brand">
+                <img src="assets/img/logo.png" alt="Logo I.E.S.T.P. Jaime Cerrón Palomino" class="logo">
+                <div class="brand-text">
+                    I.E.S.T.P. Jaime Cerrón Palomino
+                    <span class="institute-name">Chongos Bajo, Chupaca</span>
+                </div>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#programas" class="nav-link">Programas</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-content container">
+            <h1 class="hero-title">Programas de Estudio</h1>
+            <p class="hero-subtitle">Descubre nuestras dos carreras técnicas de alta demanda en el mercado laboral</p>
+            <div class="hero-stats">
+                <div class="stat-item">2 Programas Especializados</div>
+                <div class="stat-item">95% Empleabilidad</div>
+                <div class="stat-item">Formación Práctica</div>
+            </div>
+            <a href="#programas" class="btn">Explorar Programas</a>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programas" class="programs-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Programas de Estudio</h2>
+            
+            <div class="programs-grid">
+                <!-- Programa 1: Diseño y Programación Web -->
+                <div class="program-card">
+                    <div class="program-header program-bg-tech">
+                     
+                        <span class="program-category category-tech">Tecnología</span>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">Diseño y Programación Web</h3>
+                        <div class="program-meta">
+                            <span>⏱️ 3 años</span>
+                            <span>📍 Presencial</span>
+                            <span>🎓 Título Técnico</span>
+                        </div>
+                        <p class="program-description">
+                            Forma profesionales capaces de diseñar y desarrollar sitios web modernos, aplicaciones interactivas y experiencias digitales innovadoras usando las últimas tecnologías del mercado.
+                        </p>
+                        <div class="program-highlights">
+                            <h4>Lo que aprenderás:</h4>
+                            <ul class="highlights-list">
+                                <li>HTML5, CSS3 y JavaScript avanzado</li>
+                                <li>Frameworks modernos (React, Vue.js)</li>
+                                <li>Diseño UX/UI profesional</li>
+                                <li>Desarrollo responsive y móvil</li>
+                                <li>Base de datos y backend</li>
+                                <li>E-commerce y CMS</li>
+                            </ul>
+                        </div>
+                        <button class="program-btn" onclick="openModal('web')">Ver detalles completos</button>
+                    </div>
+                </div>
+
+                <!-- Programa 2: Producción Agropecuaria -->
+                <div class="program-card">
+                    <div class="program-header program-bg-agro">
+                                        
+                        <span class="program-category category-agro">Agropecuaria</span>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">Producción Agropecuaria</h3>
+                        <div class="program-meta">
+                            <span>⏱️ 3 años</span>
+                            <span>📍 Presencial</span>
+                            <span>🎓 Título Técnico</span>
+                        </div>
+                        <p class="program-description">
+                            Forma técnicos especializados en la producción sostenible de cultivos y crianza de animales, aplicando tecnologías modernas y prácticas ecológicas para el desarrollo rural.
+                        </p>
+                        <div class="program-highlights">
+                            <h4>Lo que aprenderás:</h4>
+                            <ul class="highlights-list">
+                                <li>Manejo de cultivos andinos</li>
+                                <li>Ganadería y manejo animal</li>
+                                <li>Agricultura orgánica y sostenible</li>
+                                <li>Riego tecnificado</li>
+                                <li>Sanidad vegetal y animal</li>
+                                <li>Gestión de empresas agropecuarias</li>
+                            </ul>
+                        </div>
+                        <button class="program-btn" onclick="openModal('agro')">Ver detalles completos</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Información de Admisiones</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contáctanos</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Dirección:</strong><br>
+                            Chongos Bajo, Chupaca, Junín
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Teléfono:</strong><br>
+                            +51 995603005
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email:</strong><br>
+                            admisiones@iestpjcp.edu.pe
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <strong>Horario:</strong><br>
+                            Lunes a Viernes: 8:00 AM - 13:00 PM
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Solicita más información</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefono" placeholder="Tu teléfono">
+                        </div>
+                        <div class="form-group">
+                            <select id="programa" required>
+                                <option value="">Selecciona un programa</option>
+                                <option value="web">Diseño y Programación Web</option>
+                                <option value="agro">Producción Agropecuaria</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" placeholder="Mensaje adicional (opcional)" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; 2025 I.E.S.T.P. "Jaime Cerrón Palomino" - Chongos Bajo, Chupaca. Todos los derechos reservados.</p>
+
+            <div class="footer-links">
+                <a href="https://www.facebook.com/people/IESTP-Jaime-Cerr%C3%B3n-Palomino/61576747652536/" class="footer-link" target="_blank">
+                    Facebook
+                </a>
+
+               
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- Modal -->
+    <div id="program-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Contenido del modal se carga dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Datos detallados de los programas
+        const programDetails = {
+            web: {
+                title: 'Diseño y Programación Web',
+                description: 'El programa de Diseño y Programación Web prepara profesionales integrales capaces de crear soluciones digitales completas. Los estudiantes aprenden desde los fundamentos del diseño visual hasta las tecnologías más avanzadas de desarrollo web.',
+                curriculum: [
+                    'Fundamentos de Diseño Gráfico',
+                    'HTML5 y CSS3 Avanzado',
+                    'JavaScript y Frameworks Modernos',
+                    'Diseño UX/UI Profesional',
+                    'Desarrollo Responsive',
+                    'Base de Datos y Backend',
+                    'Gestión de Proyectos Web',
+                    'Marketing Digital',
+                    'E-commerce y CMS',
+                    'Proyecto Final Integrador'
+                ],
+                requirements: [
+                    'Bachiller completo o estudios secundarios',
+                    'Certificado de estudios',
+                    'DNI vigente',
+                    'Conocimientos básicos de computación',
+                    'Creatividad y pensamiento lógico'
+                ],
+                profile: 'Diseñador y desarrollador web capaz de crear sitios web profesionales, aplicaciones interactivas, tiendas online y soluciones digitales completas.',
+                jobField: 'Agencias de publicidad digital, empresas de desarrollo web, departamentos de marketing digital, freelance, emprendimiento digital, consultoras tecnológicas.'
+            },
+            agro: {
+                title: 'Producción Agropecuaria',
+                description: 'El programa de Producción Agropecuaria forma técnicos competentes en el manejo integral de sistemas productivos agrícolas y pecuarios, con enfoque en sostenibilidad, innovación tecnológica y desarrollo rural.',
+                curriculum: [
+                    'Fundamentos de Agricultura',
+                    'Manejo de Suelos y Fertilización',
+                    'Producción de Cultivos Andinos',
+                    'Ganadería y Manejo Animal',
+                    'Sanidad Vegetal y Animal',
+                    'Riego y Conservación de Agua',
+                    'Agricultura Orgánica',
+                    'Gestión de Empresas Agropecuarias',
+                    'Procesamiento de Productos Agropecuarios',
+                    'Proyecto Productivo Final'
+                ],
+                requirements: [
+                    'Bachiller completo o estudios secundarios',
+                    'Certificado de estudios',
+                    'DNI vigente',
+                    'Aptitud física para trabajo de campo',
+                    'Interés por la agricultura y ganadería'
+                ],
+                profile: 'Técnico agropecuario especializado en la planificación, implementación y manejo de sistemas productivos sostenibles.',
+                jobField: 'Empresas agropecuarias, cooperativas agrarias, ONGs de desarrollo rural, instituciones públicas del sector agrario, consultoría técnica independiente.'
+            }
+        };
+
+        // Abrir modal
+        function openModal(programType) {
+            const program = programDetails[programType];
+            const modal = document.getElementById('program-modal');
+            const modalBody = document.getElementById('modal-body');
+            
+            modalBody.innerHTML = `
+                <h2 style="color: var(--azul-institucional); margin-bottom: 20px;">${program.title}</h2>
+                
+                <h3 style="color: var(--azul-institucional); margin: 25px 0 10px 0;">Descripción del Programa</h3>
+                <p style="margin-bottom: 20px; line-height: 1.6;">${program.description}</p>
+                
+                <h3 style="color: var(--azul-institucional); margin: 25px 0 10px 0;">Plan de Estudios</h3>
+                <ul style="margin-bottom: 20px; padding-left: 20px;">
+                    ${program.curriculum.map(subject => `<li style="margin-bottom: 5px;">${subject}</li>`).join('')}
+                </ul>
+                
+                <h3 style="color: var(--azul-institucional); margin: 25px 0 10px 0;">Requisitos de Admisión</h3>
+                <ul style="margin-bottom: 20px; padding-left: 20px;">
+                    ${program.requirements.map(req => `<li style="margin-bottom: 5px;">${req}</li>`).join('')}
+                </ul>
+                
+                <h3 style="color: var(--azul-institucional); margin: 25px 0 10px 0;">Perfil Profesional</h3>
+                <p style="margin-bottom: 20px; line-height: 1.6;">${program.profile}</p>
+                
+                <h3 style="color: var(--azul-institucional); margin: 25px 0 10px 0;">Campo Laboral</h3>
+                <p style="margin-bottom: 30px; line-height: 1.6;">${program.jobField}</p>
+                
+                <div style="text-align: center;">
+                    <a href="#contacto" class="btn" onclick="closeModal()">Solicitar más información</a>
+                </div>
+            `;
+            
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Cerrar modal
+        function closeModal() {
+            const modal = document.getElementById('program-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cerrar modal al hacer clic fuera
+        document.getElementById('program-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    const headerHeight = 80;
+                    const targetPosition = targetSection.offsetTop - headerHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Formulario de contacto
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const programa = document.getElementById('programa').value;
+            
+            if (!nombre || !email || !programa) {
+                alert('Por favor, completa todos los campos obligatorios.');
+                return;
+            }
+            
+            if (!email.includes('@')) {
+                alert('Por favor, ingresa un correo electrónico válido.');
+                return;
+            }
+            
+            alert('¡Gracias por tu interés! Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+
+        // Cerrar modal con tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
